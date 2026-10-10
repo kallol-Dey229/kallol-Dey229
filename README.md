@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Kallol Dey</h1>
 
-<h3 align="center">Full Stack Developer | CSE Undergraduate | Bangladesh 🇧🇩</h3>
+<h3 align="center">Full Stack Developer | CSE Undergraduate | Bangladesh</h3>
 
 
 ---
